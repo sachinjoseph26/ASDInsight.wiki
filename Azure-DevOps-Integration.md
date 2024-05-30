@@ -1,5 +1,3 @@
-# Azure DevOps Integration
-
 ## **Azure Pipeline**
 
 The YAML pipeline script is available in the azure-pipelines-1.yml file. This pipeline syncs the GitHub repository with Azure DevOps, automating the process of building, testing, and deploying the models.
