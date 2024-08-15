@@ -6,17 +6,6 @@ In our study, we utilized heatmaps generated from images of both autistic and no
 
 **1.	Image Preprocessing and Feature Extraction**
 
-**Data Collection:** We gathered images of autistic and non-autistic individuals.
-
-**Conversion to Heatmaps:** The collected images were converted into heatmaps to visualize areas of attention and fixation.
-
-**Feature Extraction:** From the heatmaps, we extracted several features:
-
-* num_fixations: The total number of fixations in the heatmap.
-* fixation_density: The density of fixations across the heatmap.
-* mean_intensity_heatmap: The average intensity of the heatmap.
-* max_intensity_heatmap: The maximum intensity recorded in the heatmap.
-* min_intensity_heatmap: The minimum intensity recorded in the heatmap.
 * **Data Collection:** We gathered images of autistic and non-autistic individuals.
 
 * **Conversion to Heatmaps:** The collected images were converted into heatmaps to visualize areas of attention and fixation.
@@ -56,11 +45,11 @@ In our study, we utilized heatmaps generated from images of both autistic and no
 
 The model demonstrated commendable performance with an overall accuracy of 77%, indicating its capability to distinguish between 'Autistic' and 'Not Autistic' classes. The detailed metrics, as provided in Figure 6, further corroborate the model’s performance:
 
-'Not Autistic' Class:
+**'Not Autistic' Class:**
 * Precision: 88%
 * Recall: 63%
 
-'Autistic' Class:
+**'Autistic' Class:**
 * Precision: 71%
 * Recall: 91%
 
