@@ -13,7 +13,7 @@ In this project, we used the QCHAT (Quantitative Checklist for Autism in Toddler
 
 * **2. Model Training**
   * **Model:** We trained a logistic regression model to predict the risk of ASD.
-*   **K-Fold Cross-Validation:** We employed a 10-fold cross-validation technique to evaluate the model's performance. This technique helps in assessing the model's accuracy and stability by training and validating it on different subsets of the dataset.
+  * **K-Fold Cross-Validation:** We employed a 10-fold cross-validation technique to evaluate the model's performance. This technique helps in assessing the model's accuracy and stability by training and validating it on different subsets of the dataset.
 
 **Results**
 
