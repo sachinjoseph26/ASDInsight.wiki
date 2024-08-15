@@ -12,13 +12,13 @@ In our study, we utilized heatmaps generated from images of both autistic and no
 
 * **Feature Extraction:** From the heatmaps, we extracted several features:
 
-* * num_fixations: The total number of fixations in the heatmap.
-* * fixation_density: The density of fixations across the heatmap.
-* * mean_intensity_heatmap: The average intensity of the heatmap.
-* * max_intensity_heatmap: The maximum intensity recorded in the heatmap.
-* * min_intensity_heatmap: The minimum intensity recorded in the heatmap.
+  * num_fixations: The total number of fixations in the heatmap.
+  * fixation_density: The density of fixations across the heatmap.
+  * mean_intensity_heatmap: The average intensity of the heatmap.
+  * max_intensity_heatmap: The maximum intensity recorded in the heatmap.
+  * min_intensity_heatmap: The minimum intensity recorded in the heatmap.
 
-* **Storage: **The extracted features were stored in a MongoDB database for subsequent training and analysis.
+* **Storage:** The extracted features were stored in a MongoDB database for subsequent training and analysis.
 
 
 **2.	Model Creation and Training**
