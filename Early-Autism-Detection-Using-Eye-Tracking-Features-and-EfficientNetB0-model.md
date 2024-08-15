@@ -18,20 +18,28 @@ In our study, we utilized heatmaps generated from images of both autistic and no
 * max_intensity_heatmap: The maximum intensity recorded in the heatmap.
 * min_intensity_heatmap: The minimum intensity recorded in the heatmap.
 
-* **Storage: **The extracted features were stored in a MongoDB database for subsequent training and analysis.
+**Storage: **The extracted features were stored in a MongoDB database for subsequent training and analysis.
 
 **2.	Model Creation and Training**
 
 **CNN Model Creation:** We created a Convolutional Neural Network (CNN) based on EfficientNetB0 for feature extraction
+
 **Base Model:** EfficientNetB0 is used as the feature extractor, excluding the fully connected layers at the top and applying max pooling.
+
 **Additional Dense Layers:** Two dense layers are added to further process the extracted features.
+
 **Feature Model Creation:** We defined a separate model for processing additional features
+
 **Dense Layers and Batch Normalization:** Several dense layers with ReLU activations and batch normalization to stabilize training.
+
 **Model Integration:** We combined the CNN model and feature model into a unified architecture
+
 **Concatenation and Classification:** The outputs from both models are concatenated and passed through a final dense layer for binary classification.
+
 **Compilation:** The model is compiled using the Adam optimizer and binary cross-entropy loss function.
 
 **3.	Training:** The model was trained for 10 epochs using the features extracted and stored in MongoDB.
+
 **Results**
 
 The model demonstrated commendable performance with an overall accuracy of 77%, indicating its capability to distinguish between 'Autistic' and 'Not Autistic' classes. The detailed metrics, as provided in Figure 6, further corroborate the model’s performance:
